@@ -1,0 +1,13 @@
+ticket_id,created_date,closed_date,complaint_type,descriptor,borough,status,resolution_description
+S-0001,2026-01-02 08:15:00,2026-01-02 15:30:00,Heat/Hot Water,No heat in apartment,MANHATTAN,Closed,Technician restored boiler operation and confirmed heat supply with tenant.
+S-0002,2026-01-03 19:40:00,2026-01-04 11:20:00,Plumbing,Water leak from ceiling,BROOKLYN,Closed,Plumber inspected upstairs unit and repaired leaking pipe joint.
+S-0003,2026-01-04 10:05:00,2026-01-05 09:10:00,Electrical,Flickering lights in hallway,QUEENS,Closed,Electrician replaced faulty fixture ballast and checked circuit load.
+S-0004,2026-01-05 13:25:00,2026-01-07 16:00:00,Pests,Rodent activity in kitchen,BRONX,Closed,Extermination service sealed entry points and placed bait stations.
+S-0005,2026-01-06 07:50:00,2026-01-06 10:25:00,Elevator,Elevator stuck between floors,MANHATTAN,Closed,Elevator contractor reset controller and completed emergency safety inspection.
+S-0006,2026-01-07 22:15:00,2026-01-08 08:30:00,Noise,Loud mechanical noise from HVAC room,BROOKLYN,Closed,Maintenance inspected fan assembly and scheduled bearing replacement.
+S-0007,2026-01-08 09:35:00,2026-01-10 12:45:00,Mold,Black mold around bathroom vent,QUEENS,Closed,Team cleaned affected area and opened ventilation repair work order.
+S-0008,2026-01-09 16:10:00,2026-01-10 14:55:00,Door/Lock,Broken front door lock,STATEN ISLAND,Closed,Locksmith replaced cylinder and issued new keys to tenant.
+S-0009,2026-01-10 12:00:00,2026-01-10 18:15:00,Safety,Smoke detector beeping continuously,MANHATTAN,Closed,Technician replaced smoke detector battery and tested alarm function.
+S-0010,2026-01-11 06:30:00,2026-01-11 09:45:00,Water,No hot water in entire building,BROOKLYN,Closed,Boiler vendor restored hot water circulation and monitored temperature recovery.
+S-0011,2026-01-12 14:20:00,2026-01-14 10:10:00,Appliance,Refrigerator not cooling,QUEENS,Closed,Appliance technician replaced thermostat and verified internal temperature.
+S-0012,2026-01-13 21:05:00,2026-01-14 07:50:00,Security,Main entrance door does not close,BRONX,Closed,Maintenance adjusted door closer and confirmed latch alignment.

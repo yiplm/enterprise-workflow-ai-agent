@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+venv/
+data/tickets.db
+data/nyc_311_housing_sample.csv
+screenshots/*.tmp
+screenshots/*.png
